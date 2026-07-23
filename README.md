@@ -49,6 +49,6 @@ Aquí puedes ver un resumen de mi actividad y consistencia en GitHub:
 
 ### 📬 ¿Cómo contactarme?
 
-- **LinkedIn**: [Tu Perfil de LinkedIn](https://www.linkedin.com/in/miguel-pellegrino-8a0a04198/)
+- **LinkedIn**: [Perfil de LinkedIn](https://www.linkedin.com/in/miguel-pellegrino-8a0a04198/)
 - **Correo**: [miguelpellegrino2019@gmail.com](mailto:miguelpellegrino2019@gmail.com)
 - **GitHub**: [@Miguelpellegrino](https://github.com/Miguelpellegrino)
